@@ -207,6 +207,7 @@ export function validatePeerQueueMerge(
   let baselineExpectsReply: boolean | undefined;
   let hasBaselineEpoch = false;
   let baselineEpoch: number | undefined;
+  let hasBaselineEpoch = false;
   for (const item of targets) {
     if (!isOrcaPeerDeliveryItem(item) || item.origin?.kind !== 'orca') {
       return { ok: false, reason: 'NON_PEER_ITEM' };
