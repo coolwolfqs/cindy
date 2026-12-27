@@ -447,6 +447,7 @@ function botTaskDispatchHarness(
     resolveHostExecutionSubject,
     evaluateMessageSourcePolicy,
     isSharedGuestTurnActive: () => false,
+    orcaPeerCollabHubForEvents: null,
   };
   Object.assign(stubs, overrides);
   const inputCoordinator = stubs.inputCoordinator as Record<string, unknown>;
